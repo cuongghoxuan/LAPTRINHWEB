@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <link rel="stylesheet" href="GK.css" >
+    <title>Smartphone World</title>
+   <style>
+    .tong {
+      width:95%;
+      margin:0 auto;
+      margin-top: 78px;
+      font-size: 20px;
+      background-color: rgb(248, 248, 234);
+    }
+.tdchinh{
+      color:rgb(255, 255, 255);
+      background-color: rgb(110, 165, 249);
+      text-align: center;
+      padding:1px;     
+}
+.tdchinh h2 {
+  color:white;
+  text-align: center;
+  margin-top: 1%;
+  margin-bottom:1px;
+  font-size:50px;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+.tdphu {
+  text-align: center;
+  font-size: 16px;
+  color: black;
+  margin:1%;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+.ttlh{
+    font-size:20px;
+    margin:0 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    display:flex;
+    justify-content: space-between;
+}
+section{
+    margin:0 40px;
+}
+.form{
+    margin:0 30%;
+}
+.form form {
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+.form form input,
+.form form textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.form form button{
+    padding: 10px;
+    margin-top: 2%;
+    font-size: 25px;
+    background-color: #6aa7ff;
+    color: white;
+    border-radius: 6px;
+    margin-bottom: 20%;
+}
+ .form button:hover{
+  color:rgb(231, 10, 10);
+
+}
+   </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+         <img src="logo.jpg" alt="" class="">
+        </div>
+        <nav>
+         <ul class="menu">
+             <li><a href="trangchu.html">Trang chủ</a></li>
+             <li><a href="sanpham.html">Sản phẩm</a></li>
+             <li><a href="dichvu.html">Dịch vụ</a></li>
+             <li><a href="gioithieu.html">Giới thiệu</a></li>
+             <li><a href="lienhe.html">Liên hệ</a></li>
+         </ul>
+         <div class="search">
+         <input type="text" name="" placeholder=" Tìm kiếm sản phẩm"/>
+        </div>
+        </nav>
+        </header>
+    <main class="tong">
+        <div class="tdchinh">
+            <h2>Dịch vụ của chúng tôi</h2>
+              <p class="tdphu">
+                Để lại tin nhắn, chúng tôi rất thích nghe ý kiến từ bạn.
+              </p> 
+          </div>
+    <section class="ttlh">
+        <div >
+            <h2 class="tt">Thông tin liên hệ</h2>
+            <p><strong>🏠 Địa chỉ:</strong> 371 Nguyễn Kiệm, Gò Vấp, TP.HCM</p>
+            <p><strong>☎️ Điện thoại:</strong>0909 123 456</p>
+            <p><strong>📧 Email:</strong> hotro@SmartPhoneWorld.vn</p>
+            <p><strong>⏰ Giờ làm việc:</strong> Thứ 2 - Chủ Nhật: 8h00 - 21h00</p>
+            <p><strong>🌐 Facebook:</strong>facebook.com/SmartPhoneWorld</p>
+        </div>
+        <div class="map">
+            <iframe style="margin:3%; border-radius: 8px;"src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7837.848393946271!2d106.677076!3d10.817113!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752ed8e1ebc351%3A0xcde980107fdab6de!2zVHLGsOG7nW5nIMSQ4bqhaSBo4buNYyBHaWEgxJDhu4tuaA!5e0!3m2!1svi!2sus!4v1744715067348!5m2!1svi!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+    <hr>
+    <div class="form">
+        <h2>Để lại tin nhắn cho chúng tôi</h2>
+        <form>
+            <label for="name">Họ và tên:</label>
+            <input type="text" id="name" placeholder="Họ và tên" required>
+            <label for="sdt">Số diện thoại</label>
+            <input type="tel" id="std"placeholder="Nhập sdt" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Nhập email" required>
+            <label for="message">Nội dung:</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit">Gửi</button>
+        </form>
+    </div>      
+    </main>
+    <footer>
+        <div class="tongfooter">
+          <div class="footer">
+            <h3>CHĂM SÓC KHÁCH HÀNG</h3>
+            <ul>
+              <li>Câu hỏi thường gặp</li>
+              <li>Chính sách bảo hành</li>
+              <li>Chính sách đổi trả</li>
+              <li>Chính sách bảo mật</li>
+              <li>Hướng dẫn thanh toán</li>
+            </ul>
+          </div>
+          <div class="footer">
+            <h3>LIÊN KẾT</h3>
+            <ul>
+              <li><a href="trangchu.html">Trang chủ</a></li>
+              <li><a href="sanpham.html">Sản phẩm</a></li>
+              <li><a href="gioithieu.html">Giới thiệu</a></li>
+              <li><a href="dichvu.html">Dịch vụ</a></li>
+              <li><a href="lienhe.html">Liên hệ</a></li>
+            </ul>
+          </div>
+          <div class="footer">
+            <h3>LIÊN HỆ</h3>
+            <ul>
+              <li>Email: hotro@SmartPhoneWorld.vn</li>
+              <li>Điện thoại: 0909 123 456</li>
+              <li>Địa chỉ: 371 Nguyễn Kiệm, Gò Vấp, TP.HCM</li>
+            </ul>
+            <div class="follow">
+              <h4>THEO DÕI CHÚNG TÔI</h4>
+              <div class="icon">
+              <i class="fab fa-facebook-f"></i>
+              <i class="fab fa-facebook-messenger"></i>
+              <i class="fab fa-instagram"></i>
+              <i class="fab fa-youtube"></i> 
+              </div>   
+            </div>
+          </div>
+        </div>
+    </footer>
+        <div class="footercuoi">
+          &copy; 2025 Bản quyền thuộc về SmartPhone World.
+        </div>
+</body>
+</html>

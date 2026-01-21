@@ -1,0 +1,84 @@
+*{
+    box-sizing: border-box;
+}
+header {
+width:100%;
+display: flex;
+justify-content:space-between;
+align-items: center;
+padding: 0 20px; 
+background-color:rgb(212, 209, 209);
+position:fixed;
+top:0%;
+}
+.logo img {
+height: 70px;
+}
+
+.menu{
+list-style: none;
+padding: 0;
+margin: 0;
+display: flex;
+}
+nav{
+    display:flex;
+}
+nav input{
+    padding:0 40px;
+}
+.menu a {
+margin:0 15px;
+text-decoration: none; 
+color:black;
+font-size: 20px;
+transition:color 0.3 ease;
+}
+nav a:hover{
+color:rgb(234, 13, 13);
+}
+.search{
+padding:5px;
+}
+footer{
+    width:95%;
+    margin:0 auto;
+    margin-top:2px;
+    background-color:#d2d2d2;
+    color: black;
+    padding:0% 5%;
+    font-size: 17px;
+  }
+  .tongfooter{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .tongfooter h3{
+    border-bottom: 1px solid black;
+    padding:10px 38px;
+  }
+  .footer ul li, a{
+    list-style-type: none;
+    text-align:left;
+    text-decoration:none;
+    color:black;
+  }
+  .footer ul a:hover{
+    color:rgb(83, 136, 228);
+  }
+  .follow{
+    padding:0 40px;
+    margin-bottom: 0%;
+  }
+  .icon{
+    font-size: 25px;
+    margin-top:0%;  
+  }
+  .footercuoi{
+    width:95%;
+    margin:0 auto;
+    background-color: rgb(143, 141, 141);
+    font-size: 18px;
+    padding:15px 20px;
+  }

@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <title>Smartphone World</title>
+    <link rel="stylesheet" href="GK.css" class="">
+    <style>
+.toanboweb{
+ width: 100%;
+ background-color: rgb(253, 245, 245);
+ margin: 0 auto;  
+ border: solid 1px rgb(210, 183, 183);
+ font-size: 18px;
+}   
+main{
+    display: flex;
+    margin-top: 70px;
+    justify-content: space-between;                                                                   
+}
+aside{
+    width: 24%;
+    background-color: white;
+    position:fixed;
+    height:50%;
+}
+aside h5{
+    color: white;
+    background-color:rgb(243, 65, 65);
+    width:100%;
+    margin: 0px;
+    padding: 10px;
+    text-align: center;
+}
+
+section{
+    width: 75%;
+    margin-left: 25%;
+}
+.tongsanpham{
+    display: flex;
+    justify-content:space-between;
+    flex-wrap: wrap;
+}
+.sanpham{
+    width:15%;
+    border:0px solid rgb(133, 130, 130);
+    text-align: center;
+    border-radius: 10%;
+    background-color: rgb(255, 255, 255);
+    padding:20px 5px;
+    margin:20px 5px;
+}
+.sanpham:hover{
+   transform:scale(1.05);
+}
+.tensp{
+    color: black;
+}
+.giasp{
+    color: red;
+    font-weight: bold;
+}
+.buy-btn{
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 5px;
+}
+.buy-btn:hover{
+    background:yellow;
+}
+h6{
+    font-size: 30px;
+    color:red;
+    text-align: center;
+    margin-top: 3%;
+    margin-bottom: 0%;
+  } 
+  .tong p{
+    text-decoration: none;
+   }
+.dmc{
+    display:none;
+    right:100%;
+    border:1px solid black;
+}
+.dmc ul li{
+    text-decoration: none;
+}
+.tong:hover .dmc{
+    display:flex;
+  }
+  footer, .footercuoi{
+    width:100%;
+  }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+         <img src="logo.jpg" alt="" class="">
+        </div>
+        <nav>
+         <ul class="menu">
+             <li><a href="trangchu.html">Trang chủ</a></li>            
+             <li><a href="sanpham.html">Sản phẩm</a></li>
+             <li><a href="dichvu.html">Dịch vụ</a></li>
+             <li><a href="gioithieu.html">Giới thiệu</a></li>
+             <li><a href="lienhe.html">Liên hệ</a></li>
+         </ul>
+         <div class="search">
+         <input type="text" name="" placeholder=" Tìm kiếm sản phẩm"/>
+        </div>
+        </nav>
+        </header>
+    </header>
+       <div class="toanboweb">
+        <main>
+            <aside>
+                <h5>DANH MỤC SẢN PHẨM</h5>
+                <ul>
+                    <div class="tong">
+                        <p>IPHONE</p>
+                        <div class="dmc">
+                            <ul>
+                                <li>Iphone 16 - Series</li>
+                                <li>Iphone 15 - Series</li>
+                                <li>Iphone 14 - Series</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tong">
+                        <p>REALME</p>
+                        <div class="dmc">
+                            <ul>
+                                <li>Realme Note</li>
+                                <li>Realme C</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tong">
+                       <p>SAMSUNG</p>
+                        <div class="dmc">
+                            <ul>
+                                <li>Galaxy S25 Series</li>                 
+                                <li>Galaxy S24 Series</li>
+                                <li>Galaxy Z (Màn hình gập)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tong">
+                       <p>XIAOMI</p>
+                        <div class="dmc">
+                            <ul>
+                                <li>Xiaomi Mi</li>
+                                <li>Xiaomi Redmi</li>
+                                <li>Redmi Note 14</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tong">
+                        <p>PHỤ KIỆN ĐIỆN THOẠI</p>
+                        <div class="dmc">
+                            <ul>
+                                <li>Sạc dự phòng</li>
+                                <li>Cáp sạc</li>
+                                <li>Ốp lưng</li>
+                            </ul>
+                        </div>
+                    </div>
+                </ul>
+            </aside>
+            <section>
+                <img src="https://tinyurl.com/27cfaop2" alt="Quảng cáo" width="100%">
+                <div class="tongsanpham">
+                    <div class="sanpham">         
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/334864/iphone-16e-den-thumb-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">iPhone 16e - 128GB</p>
+                        <p class="giasp">16.590.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="chitiet.html" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/329149/iphone-16-pro-max-sa-mac-thumb-1-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">iPhone 16 Pro Max 256GB</p>
+                        <p class="giasp">31.190.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="chitiet1.html" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/329138/iphone-16-plus-hong-thumb-1-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">iPhone 16 Plus 128GB</p>
+                        <p class="giasp">22.590.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="chitiet2.html" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/329135/iphone-16-xanh-mong-ket-thumbnew-600x600.png" width="100%" alt="">
+                        <p class="tensp">iPhone 16 128GB</p>
+                        <p class="giasp">19.290.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="chitiet3.html" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/329143/iphone-16-pro-tu-nhien-thumb-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">iPhone 16 Pro 128GB</p>
+                        <p class="giasp">25.490.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/305658/iphone-15-pro-max-black-thumbnew-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">iPhone 15 Pro Max 256GB</p>
+                        <p class="giasp">29.990.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/303891/iphone-15-plus-128gb-xanh-thumb-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">iPhone 15 Plus 128GB</p>
+                        <p class="giasp">19.690.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/281570/iphone-15-hong-thumb-1-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">iPhone 15 128GB</p>
+                        <p class="giasp">15.990.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/289710/iPhone-14-plus-thumb-den-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">iPhone 14 Plus 256GB</p>
+                        <p class="giasp">21.990.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/240259/iPhone-14-plus-thumb-xanh-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">iPhone 14 128GB</p>
+                        <p class="giasp">12.990.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/335307/realme-c75x-pink-thumbn-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">realme C75x 8GB/128GB</p>
+                        <p class="giasp">5.290.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/332234/realme-c75-8gb-128gb-thumb-1-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">realme C75 8GB/128GB</p>
+                        <p class="giasp">5.390.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/328625/realme-c65s-green-thumb-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">realme C65s 8GB/128GB</p>
+                        <p class="giasp">3.690.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/330619/realme-13-plus-vang-thumb-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">realme 13+ 5G 12GB/256GB</p>
+                        <p class="giasp">7.990.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/42/333281/realme-note-60x-4gb-191224-040048-245-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">realme Note 60x 4GB/64GB</p>
+                        <p class="giasp">2.990.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/321434/realme-note-50-black-thumb-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">realme Note 50 3GB/64GB</p>
+                        <p class="giasp">2.490.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/329330/realme-note-60-black-thumb-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">realme Note 60 6GB/128GB</p>
+                        <p class="giasp">3.190.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/329330/realme-note-60-black-thumb-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Samsung Galaxy S25 Ultra 5G 12GB/256GB</p>
+                        <p class="giasp">27.990.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/329330/realme-note-60-black-thumb-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Samsung Galaxy S25 5G 12GB/256GB</p>
+                        <p class="giasp">19.290.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/329330/realme-note-60-black-thumb-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Samsung Galaxy S25 Plus 5G 12GB/256GB</p>
+                        <p class="giasp">22.790.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/322777/samsung-galaxy-z-fold6-gray-thumbai-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Samsung Galaxy Z Fold6 5G 12GB/512GB</p>
+                        <p class="giasp">39.990.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/320722/samsung-galaxy-z-flip6-thumb-1-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Samsung Galaxy Z Flip6 5G 12GB/256GB</p>
+                        <p class="giasp">18.490.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/322779/samsung-galaxy-z-flip6-512gb-thumb-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Samsung Galaxy Z Flip6 5G 12GB/512GB</p>
+                        <p class="giasp">24.890.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/307174/samsung-galaxy-s24-ultra-5g-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Samsung Galaxy S24 Ultra 5G 12GB/256GB</p>
+                        <p class="giasp">23.990.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/319665/samsung-galaxy-s24-256gb-5g-thumb-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Samsung Galaxy S24 5G 8GB/256GB</p>
+                        <p class="giasp">14.590.000₫
+                        </p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/42/322789/samsung-galaxy-s24-fe-thumb-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Samsung Galaxy S24 FE 5G 8GB/128GB</p>
+                        <p class="giasp">12.990.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/57/334149/pin-sac-du-phong-10000mah-type-c-pd-qc-3-0-33w-xiaomi-pb1033mi-thumb-638730682186329587-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Xiaomi 33W PB1033MI</p>
+                        <p class="giasp">690.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdnv2.tgdd.vn/mwg-static/dmx/Products/Images/57/334717/pin-sac-du-phong-20000mah-type-c-pd-22-5w-baseus-lipow-ppjp312-thumb-638754899011759442-300x300.jpg" width="100%" alt="">
+                        <p class="tensp">Baseus Lipow 22.5W PPJP312 kèm Cáp</p>
+                        <p class="giasp">590.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/57/334152/pin-sac-du-phong-10000mah-type-c-pd-qc-3-0-22-5w-xiaomi-lite-p16zm-thumb-1-638730734350398144-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Xiaomi 22.5W Lite P16ZM</p>
+                        <p class="giasp">390.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/57/331854/pin-sac-du-phong-25000mah-type-c-pd-qc-3-0-200w-ugreen-pb722-thumb-1-638671919890556086-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Ugreen 200W PB722</p>
+                        <p class="giasp">1.920.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/58/328421/cap-type-c-type-c-2m-xmobile-dr-t11-thumb-01-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Cáp Type C - Type C 2m Xmobile DR-T11</p>
+                        <p class="giasp">165.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/9499/328141/sac-xe-hoi-type-c-pd-30w-baseus-tiny-star-mini-vchxxc-thumb-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Sạc xe hơi Baseus VCHXXC</p>
+                        <p class="giasp">180.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/9499/336362/adapter-sac-3-cong-usb-type-c-iq4-gan-120w-anker-a2148-thumb-638791462578124738-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Sạc 3 cổng Anker A2148</p>
+                        <p class="giasp">1.690.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/60/329776/op-lung-magsafe-iphone-16-pro-nhua-trong-apple-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Ốp lưng MagSafe iPhone 16 Pro</p>
+                        <p class="giasp">1.430.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/60/329780/op-lung-magsafe-iphone-16-nhua-trong-apple-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Ốp lưng MagSafe iPhone 16</p>
+                        <p class="giasp">1.430.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                    <div class="sanpham">
+                        <img src="https://cdn.tgdd.vn/Products/Images/60/329774/op-lung-magsafe-iphone-16-plus-nhua-trong-apple-600x600.jpg" width="100%" alt="">
+                        <p class="tensp">Ốp lưng MagSafe iPhone 16 Plus</p>
+                        <p class="giasp">1.430.000₫</p>
+                        <img src="sao.png" alt="rating">
+                        <br>
+                        <a href="" class="buy-btn">Mua hàng</a>
+                    </div>
+                </div>
+            </section>
+        </main>       
+    </div>
+    <footer>
+            <div class="tongfooter">
+              <div class="footer">
+                <h3>CHĂM SÓC KHÁCH HÀNG</h3>
+                <ul>
+                  <li>Câu hỏi thường gặp</li>
+                  <li>Chính sách bảo hành</li>
+                  <li>Chính sách đổi trả</li>
+                  <li>Chính sách bảo mật</li>
+                  <li>Hướng dẫn thanh toán</li>
+                </ul>
+              </div>
+              <div class="footer">
+                <h3>LIÊN KẾT</h3>
+                <ul>
+                    <li><a href="trangchu.html">Trang chủ</a></li>
+                    <li><a href="sanpham.html">Sản phẩm</a></li>
+                    <li><a href="gioithieu.html">Giới thiệu</a></li>
+                    <li><a href="dichvu.html">Dịch vụ</a></li>
+                    <li><a href="lienhe.html">Liên hệ</a></li>
+                </ul>
+              </div>
+              <div class="footer">
+                <h3>LIÊN HỆ</h3>
+                <ul>
+                  <li>Email: hotro@SmartPhoneWorld.vn</li>
+                  <li>Điện thoại: 0909 123 456</li>
+                  <li>Địa chỉ: 317 Nguyễn Kiệm, Gò Vấp TP.HCM</li>
+                </ul>
+                <div class="follow">
+                  <h4>THEO DÕI CHÚNG TÔI</h4>
+                  <div class="icon">
+                  <i class="fab fa-facebook-f"></i>
+                  <i class="fab fa-facebook-messenger"></i>
+                  <i class="fab fa-instagram"></i>
+                  <i class="fab fa-youtube"></i> 
+                  </div>   
+                </div>
+              </div>
+            </div>
+        </footer>
+            <div class="footercuoi">
+              &copy; 2025 Bản quyền thuộc về SmartPhone World.
+            </div>
+</body>
+</html>
